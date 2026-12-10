@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-planner"
+version = "0.1.0"
+description = "LLM-planned active learning with two surrogate models (image-patch DKGP and coordinate GPR)"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "torch",
+    "joblib",
+    "engagegp @ git+https://github.com/yongtaoliu/ENGAGEGP.git@d372b33fe7e1e7b0df1a3f1c7b15dbc2b677c95a",
+]
+
+[project.optional-dependencies]
+notebook = ["matplotlib", "seaborn", "pandas", "jupyter", "nbformat"]
+test = ["pytest"]
+
+[project.scripts]
+llm-planner = "llm_planner.cli:main"
+
+[tool.setuptools]
+packages = ["llm_planner"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

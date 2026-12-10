@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: llm-planner
+Version: 0.1.0
+Summary: LLM-planned active learning with two surrogate models (image-patch DKGP and coordinate GPR)
+Requires-Python: >=3.10
+Requires-Dist: numpy
+Requires-Dist: torch
+Requires-Dist: joblib
+Requires-Dist: engagegp @ git+https://github.com/yongtaoliu/ENGAGEGP.git@d372b33fe7e1e7b0df1a3f1c7b15dbc2b677c95a
+Provides-Extra: notebook
+Requires-Dist: matplotlib; extra == "notebook"
+Requires-Dist: seaborn; extra == "notebook"
+Requires-Dist: pandas; extra == "notebook"
+Requires-Dist: jupyter; extra == "notebook"
+Requires-Dist: nbformat; extra == "notebook"
+Provides-Extra: test
+Requires-Dist: pytest; extra == "test"

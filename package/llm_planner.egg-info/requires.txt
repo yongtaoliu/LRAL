@@ -1,0 +1,14 @@
+numpy
+torch
+joblib
+engagegp @ git+https://github.com/yongtaoliu/ENGAGEGP.git@d372b33fe7e1e7b0df1a3f1c7b15dbc2b677c95a
+
+[notebook]
+matplotlib
+seaborn
+pandas
+jupyter
+nbformat
+
+[test]
+pytest

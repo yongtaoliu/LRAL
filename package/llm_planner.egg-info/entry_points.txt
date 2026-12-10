@@ -1,0 +1,2 @@
+[console_scripts]
+llm-planner = llm_planner.cli:main
